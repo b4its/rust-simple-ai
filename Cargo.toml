@@ -4,3 +4,12 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.11", features = ["json", "rustls-tls", "stream"] } # Fitur "stream" PENTING
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+axum = "0.7"              # Framework web modern untuk Rust
+tower-http = { version = "0.5", features = ["cors"] } # Untuk izin akses frontend
+futures = "0.3"           # Untuk manipulasi stream
+async-stream = "0.3"      # untuk async stream data
+dotenvy = "0.15"          # Untuk load .env file
